@@ -1,0 +1,13 @@
+code,name,description,isActive
+basketball,Basketball,,true
+coding,Coding,,true
+gaming,Gaming,,true
+running,Running,,true
+hiking,Hiking,,true
+swimming,Swimming,,true
+tennis,Tennis,,true
+volleyball,Volleyball,,true
+study_groups,Study Groups,,true
+art,Art,,true
+theatre,Theatre,,true
+volunteering,Volunteering,Community service,true
