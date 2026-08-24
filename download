@@ -1,9 +1,7 @@
 # Dependencies
 node_modules/
-test/
-tests/
 
-# Environment variables
+# Environment variables (never commit real secrets)
 .env
 .env.local
 .env.production
@@ -11,15 +9,21 @@ tests/
 # Build outputs
 dist/
 build/
+coverage/
 
 # Logs
 *.log
 logs/
 
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
 
 # IDE
 .vscode/
 .idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.bak
